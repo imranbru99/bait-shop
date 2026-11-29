@@ -249,5 +249,7 @@ Staff: counter and cooler records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
